@@ -15,8 +15,8 @@ A Chrome extension learns what my mindless scrolling looks like from in-the-mome
 [Protocol](https://github.com/aakashtiwarisolutions/scrollNudge/blob/main/Tiwari_ScrollNudge_Protocol_2026.pdf) · [Pre-registration](https://osf.io/hv8cg) · [Code](https://github.com/aakashtiwarisolutions/scrollNudge) · [DOI](https://doi.org/10.5281/zenodo.24187063)
 
 **GrindSense: Private, On-Device Detection of Sleep Bruxism from Smartphone Audio** (2026, data collection in progress)
-A compact CNN that listens for night-time teeth grinding on an iPhone and runs fully offline, so no bedroom audio ever leaves the phone. Includes an event detector and labeling tool for overnight recordings.
-[Research Plan](https://github.com/aakashtiwarisolutions/GrindSense/blob/main/GrindSense_Research_Plan.pdf) · [Code](https://github.com/aakashtiwarisolutions/GrindSense) · [DOI](https://doi.org/10.5281/zenodo.24288332)
+A compact CNN that listens for night-time teeth grinding on an iPhone and runs fully offline, so no bedroom audio ever leaves the phone. A pilot study tested whether the model knows when it is confused: accuracy fell from 78% to 33% under loud household noise, and a single model could not spot unfamiliar sounds, while disagreement inside a small ensemble could.
+[Research Plan](https://github.com/aakashtiwarisolutions/GrindSense/blob/main/GrindSense_Research_Plan.pdf) · [Pilot Study](https://github.com/aakashtiwarisolutions/GrindSense/tree/main/uncertainty_pilot) · [Code](https://github.com/aakashtiwarisolutions/GrindSense) · [DOI](https://doi.org/10.5281/zenodo.24288332)
 
 ## Projects
 
@@ -39,8 +39,8 @@ Designed and deployed REST APIs in Python and Node.js serving 10K+ users, built 
 ## Skills
 
 **Machine learning:** Python, PyTorch, scikit-learn, XGBoost, pandas, NumPy, OpenCV, Jupyter
+**Deep learning and uncertainty:** CNNs, audio spectrograms, MC dropout, deep ensembles, calibration, Core ML
 **Security ML:** adversarial attacks and training, membership inference, phishing detection
-**Audio and on-device ML:** spectrograms, CNNs, Core ML
 **Software:** Node.js, Go, Java, Angular, Flutter, Swift, REST APIs, LaTeX
 **Data and cloud:** PostgreSQL, MongoDB, Redis, AWS (S3, Lambda, Step Functions), Azure DevOps, CI/CD
 
@@ -48,7 +48,7 @@ Designed and deployed REST APIs in Python and Node.js serving 10K+ users, built 
 
 - AWS Certified Machine Learning Engineer, Associate (MLA-C01)
 - AWS Certified Solutions Architect, Associate (SAA-C03)
-- Microsoft Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
 - NPTEL: Introduction to Cyber Security; Deep Learning and IoT
 
 ## Contact
