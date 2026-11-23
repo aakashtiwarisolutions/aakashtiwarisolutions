@@ -6,16 +6,16 @@ I work on trustworthy and secure machine learning: how ML systems can be attacke
 
 ## Research
 
-**Name Games: Adversarial Domain Renaming Against Machine Learning Phishing Detectors** (2026)
-Simple renaming edits, like changing .top to .org, let attackers evade a phishing detector for 83.9% of the phishing links it caught. Adversarial training nearly triples recall under attack.
+**Name Games: Adversarial Domain Renaming Against Machine Learning Phishing Detectors** (2026)<br>
+Simple renaming edits, like changing .top to .org, let attackers evade a phishing detector for 83.9% of the phishing links it caught. Adversarial training nearly triples recall under attack.<br>
 [Paper](https://github.com/aakashtiwarisolutions/name-games/blob/main/paper/Tiwari_Name_Games_2026.pdf) · [Code](https://github.com/aakashtiwarisolutions/name-games) · [DOI](https://doi.org/10.5281/zenodo.24187103)
 
-**Catching the Habit in the Act: A Pre-Registered N-of-1 Trial of Machine-Learning-Timed Nudges Against Mindless Scrolling** (2026, data collection in progress)
-A Chrome extension learns what my mindless scrolling looks like from in-the-moment check-ins and shows a gentle nudge, in a randomized 21-day experiment.
+**Catching the Habit in the Act: A Pre-Registered N-of-1 Trial of Machine-Learning-Timed Nudges Against Mindless Scrolling** (2026, data collection in progress)<br>
+A Chrome extension learns what my mindless scrolling looks like from in-the-moment check-ins and shows a gentle nudge, in a randomized 21-day experiment.<br>
 [Protocol](https://github.com/aakashtiwarisolutions/scrollNudge/blob/main/Tiwari_ScrollNudge_Protocol_2026.pdf) · [Pre-registration](https://osf.io/hv8cg) · [Code](https://github.com/aakashtiwarisolutions/scrollNudge) · [DOI](https://doi.org/10.5281/zenodo.24187063)
 
-**GrindSense: Private, On-Device Detection of Sleep Bruxism from Smartphone Audio** (2026, data collection in progress)
-A compact CNN that listens for night-time teeth grinding on an iPhone and runs fully offline, so no bedroom audio ever leaves the phone. A pilot study tested whether the model knows when it is confused: accuracy fell from 78% to 33% under loud household noise, and a single model could not spot unfamiliar sounds, while disagreement inside a small ensemble could.
+**GrindSense: Private, On-Device Detection of Sleep Bruxism from Smartphone Audio** (2026, data collection in progress)<br>
+A compact CNN that listens for night-time teeth grinding on an iPhone and runs fully offline, so no bedroom audio ever leaves the phone. A pilot study tested whether the model knows when it is confused: accuracy fell from 78% to 33% under loud household noise, and a single model could not spot unfamiliar sounds, while disagreement inside a small ensemble could.<br>
 [Research Plan](https://github.com/aakashtiwarisolutions/GrindSense/blob/main/GrindSense_Research_Plan.pdf) · [Pilot Study](https://github.com/aakashtiwarisolutions/GrindSense/tree/main/uncertainty_pilot) · [Code](https://github.com/aakashtiwarisolutions/GrindSense) · [DOI](https://doi.org/10.5281/zenodo.24288332)
 
 ## Projects
@@ -30,6 +30,7 @@ A compact CNN that listens for night-time teeth grinding on an iPhone and runs f
 ## Experience
 
 **Accenture** (Aug 2021 to Sep 2024)
+
 - Application Development Analyst (Sep 2022 to Sep 2024), promoted from Associate
 - Application Development Associate (Aug 2021 to Aug 2022)
 - Pinnacle Award for Best Teamwork (Jan 2023)
@@ -38,11 +39,11 @@ Designed and deployed REST APIs in Python and Node.js serving 10K+ users, built 
 
 ## Skills
 
-**Machine learning:** Python, PyTorch, scikit-learn, XGBoost, pandas, NumPy, OpenCV, Jupyter
-**Deep learning and uncertainty:** CNNs, audio spectrograms, MC dropout, deep ensembles, calibration, Core ML
-**Security ML:** adversarial attacks and training, membership inference, phishing detection
-**Software:** Node.js, Go, Java, Angular, Flutter, Swift, REST APIs, LaTeX
-**Data and cloud:** PostgreSQL, MongoDB, Redis, AWS (S3, Lambda, Step Functions), Azure DevOps, CI/CD
+- **Machine learning:** Python, PyTorch, scikit-learn, XGBoost, pandas, NumPy, OpenCV, Jupyter
+- **Deep learning and uncertainty:** CNNs, audio spectrograms, MC dropout, deep ensembles, calibration, Core ML
+- **Security ML:** adversarial attacks and training, membership inference, phishing detection
+- **Software:** Node.js, Go, Java, Angular, Flutter, Swift, REST APIs, LaTeX
+- **Data and cloud:** PostgreSQL, MongoDB, Redis, AWS (S3, Lambda, Step Functions), Azure DevOps, CI/CD
 
 ## Certifications
 
